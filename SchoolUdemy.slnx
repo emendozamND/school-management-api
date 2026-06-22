@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AccesoDatos/AccesoDatos.csproj" />
+  <Project Path="WebApi/WebApi.csproj" Id="130c9c3e-25c2-474c-b8cc-6c0ba4e09d6b" />
+</Solution>
